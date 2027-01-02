@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="chart-title chart-description" style="max-width:100%;height:auto;font-family:system-ui,Segoe UI,sans-serif">
+<title id="chart-title">GitHub contributions for @ihmorol: 264 in 30 days</title>
+<desc id="chart-description">264 GitHub contributions from 2026-12-04 through 2027-01-02, inclusive. Daily counters for @ihmorol; last day 0; daily maximum 42. The vertical axis starts at zero; straight lines join the 30 daily values. Calendar counters only, with no repository details. Dates are UTC. Today's counts may change.</desc>
+<rect width="900" height="320" rx="12" fill="#0F172A"/>
+<g fill="#E2E8F0">
+<text x="32" y="36" font-size="26" font-weight="600">GitHub contributions</text>
+<text x="868" y="36" text-anchor="end" font-size="20">2026-12-04 – 2027-01-02</text>
+<text x="32" y="72" font-size="22">264 total · 0 last day · 42 daily max</text>
+</g>
+<g fill="#94A3B8" font-size="20">
+<line x1="72" x2="868" y1="240.00" y2="240.00" stroke="#334155" stroke-width="1"/>
+<text x="60" y="247.00" text-anchor="end">0</text>
+<line x1="72" x2="868" y1="194.67" y2="194.67" stroke="#334155" stroke-width="1"/>
+<text x="60" y="201.67" text-anchor="end">20</text>
+<line x1="72" x2="868" y1="149.33" y2="149.33" stroke="#334155" stroke-width="1"/>
+<text x="60" y="156.33" text-anchor="end">40</text>
+<line x1="72" x2="868" y1="104.00" y2="104.00" stroke="#334155" stroke-width="1"/>
+<text x="60" y="111.00" text-anchor="end">60</text>
+<line x1="72.00" x2="72.00" y1="240" y2="246" stroke="#334155"/>
+<text x="72.00" y="272" text-anchor="start">Dec 04</text>
+<line x1="236.69" x2="236.69" y1="240" y2="246" stroke="#334155"/>
+<text x="236.69" y="272" text-anchor="middle">Dec 10</text>
+<line x1="401.38" x2="401.38" y1="240" y2="246" stroke="#334155"/>
+<text x="401.38" y="272" text-anchor="middle">Dec 16</text>
+<line x1="566.07" x2="566.07" y1="240" y2="246" stroke="#334155"/>
+<text x="566.07" y="272" text-anchor="middle">Dec 22</text>
+<line x1="730.76" x2="730.76" y1="240" y2="246" stroke="#334155"/>
+<text x="730.76" y="272" text-anchor="middle">Dec 28</text>
+<line x1="868.00" x2="868.00" y1="240" y2="246" stroke="#334155"/>
+<text x="868.00" y="272" text-anchor="end">Jan 02</text>
+</g>
+<path d="M 72,240 L 72.00,228.67 99.45,228.67 126.90,224.13 154.34,144.80 181.79,240.00 209.24,235.47 236.69,224.13 264.14,237.73 291.59,190.13 319.03,169.73 346.48,226.40 373.93,237.73 401.38,192.40 428.83,187.87 456.28,167.47 483.72,240.00 511.17,240.00 538.62,224.13 566.07,210.53 593.52,208.27 620.97,221.87 648.41,240.00 675.86,240.00 703.31,228.67 730.76,228.67 758.21,228.67 785.66,240.00 813.10,240.00 840.55,235.47 868.00,240.00 L 868,240 Z" fill="#2DD4BF" fill-opacity="0.12"/>
+<polyline points="72.00,228.67 99.45,228.67 126.90,224.13 154.34,144.80 181.79,240.00 209.24,235.47 236.69,224.13 264.14,237.73 291.59,190.13 319.03,169.73 346.48,226.40 373.93,237.73 401.38,192.40 428.83,187.87 456.28,167.47 483.72,240.00 511.17,240.00 538.62,224.13 566.07,210.53 593.52,208.27 620.97,221.87 648.41,240.00 675.86,240.00 703.31,228.67 730.76,228.67 758.21,228.67 785.66,240.00 813.10,240.00 840.55,235.47 868.00,240.00" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="868.00" cy="240.00" r="4" fill="#2DD4BF"/>
+<text x="32" y="306" fill="#94A3B8" font-size="20">As of 2027-01-02 UTC · Today's counts may change.</text>
+</svg>
